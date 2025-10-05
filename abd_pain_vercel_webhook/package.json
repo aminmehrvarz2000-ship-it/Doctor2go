@@ -1,0 +1,13 @@
+{
+  "name": "abd-pain-vercel-webhook",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "dialogflow-fulfillment": "^0.6.1"
+  },
+  "scripts": {
+    "dev": "vercel dev",
+    "start": "node api/webhook.js"
+  }
+}
